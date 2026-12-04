@@ -3,25 +3,25 @@
     "id": "health-waiting-period",
     "category": "health",
     "topic": "The initial waiting period in a health insurance policy",
-    "brief": "Most health plans do not pay for any illness in roughly the first 30 days. Specific listed illnesses (hernia, cataract, joint replacement, piles) often have a 1-2 year wait, and pre-existing diseases 2-4 years. Exact numbers vary by policy, so tell readers to check the wording. Angle: people buy a policy and assume cover starts tomorrow."
+    "brief": "Health policies can have an initial waiting period, plus separate waiting periods for specified conditions and pre-existing diseases. Durations and exceptions vary under the current rules and policy wording. Angle: people buy a policy and assume cover starts tomorrow; encourage them to check when the relevant cover begins."
   },
   {
     "id": "health-ped-disclosure",
     "category": "health",
     "topic": "Why not disclosing a pre-existing disease is the biggest claim killer",
-    "brief": "Pre-existing disease usually means anything diagnosed or treated in the 36-48 months before buying, though the exact window is policy-specific. Non-disclosure is one of the most common reasons claims get rejected. Angle: the insurer's job is to underwrite you; your only job is to tell the truth on the form."
+    "brief": "A condition diagnosed, treated or advised about before buying may meet the policy's definition of a pre-existing disease; the look-back period depends on current rules and wording. Disclose medical history accurately and ask the insurer if unsure. Angle: accurate disclosure lets the insurer assess the application."
   },
   {
     "id": "health-room-rent-limit",
     "category": "health",
-    "topic": "How a room-rent limit quietly shrinks your claim",
-    "brief": "If the policy caps the room at a single private AC room and you take a deluxe room, most insurers apply proportionate deduction: they pay the same proportion of the whole bill, not just the room charge. Angle: the room category you pick at admission can cut your payout everywhere else."
+    "topic": "When a room-rent limit can reduce your claim",
+    "brief": "Some policies with room-category limits may apply a proportionate deduction to other hospital charges when a higher room category is chosen; rules and exceptions vary by wording. Check the room eligibility clause before admission. Angle: the room choice can affect more than the room charge under some policies."
   },
   {
     "id": "health-copay",
     "category": "health",
     "topic": "What a co-pay clause actually costs you",
-    "brief": "A co-pay is the share of every claim you pay yourself, commonly 10-20% in senior-citizen plans. On a Rs 5 lakh bill, a 20% co-pay means Rs 1 lakh comes from your pocket even though you are insured. Angle: a cheaper premium often buys a co-pay you will feel at claim time."
+    "brief": "A co-pay is the share of an admissible claim you pay yourself, if the policy applies one. For example, 20% of an admissible Rs 5 lakh claim is Rs 1 lakh, before any other deductions. Check the percentage and when it applies. Angle: a lower premium can come with a cost-sharing clause you will feel at claim time."
   },
   {
     "id": "health-deductible",
@@ -32,62 +32,62 @@
   {
     "id": "health-network-hospitals",
     "category": "health",
-    "topic": "Cashless only works at network hospitals",
-    "brief": "Cashless admission is available only at hospitals on the insurer's or TPA's network. The same treatment at a non-network hospital becomes a reimbursement claim. Angle: before you buy, check that the good hospitals near you are on the list, and recheck it every year."
+    "topic": "Check cashless eligibility with your insurer before admission",
+    "brief": "Cashless treatment is commonly arranged through network hospitals, and some insurers may offer it elsewhere under specific arrangements and approval. Confirm the hospital's current status and process with the insurer or TPA. Treatment at a non-network hospital may still be claimable by reimbursement, subject to the policy. Angle: verify the route before planned treatment."
   },
   {
     "id": "health-cashless-vs-reimbursement",
     "category": "health",
     "topic": "Cashless versus reimbursement, explained simply",
-    "brief": "In cashless, the insurer settles directly with the hospital and you pay only the non-payable part. In reimbursement, you pay the hospital first and file for a refund. Cashless needs pre-authorisation and network hospitals; reimbursement needs every original bill. Angle: know which one you have before an emergency, not during it."
+    "brief": "With cashless treatment, an insurer settles eligible expenses with the hospital after authorisation; the patient may still owe non-payable or other amounts. With reimbursement, the patient pays first and submits a claim. Availability, documents and whether originals are needed depend on the insurer and policy. Angle: know the process before an emergency, not during it."
   },
   {
     "id": "health-floater-vs-individual",
     "category": "health",
     "topic": "Family floater or individual cover?",
-    "brief": "A family floater gives everyone one shared sum insured, which is cheaper but a single big claim can exhaust it for the whole family. Individual policies give each person their own sum insured but cost more. Angle: shared cover is fine until the year one family member actually needs it."
+    "brief": "A family floater generally gives covered members access to a shared sum insured; one large claim can reduce what remains for others. Separate individual policies give each person a distinct sum insured, but total premiums and terms vary. Angle: compare who shares the cover and how much remains after a claim."
   },
   {
     "id": "health-maternity-cover",
     "category": "health",
     "topic": "Maternity cover comes with a waiting period",
-    "brief": "Maternity benefit usually kicks in after 2-4 years, with separate sub-limits for normal delivery and C-section, and newborn cover details worth checking. Angle: buying a policy after planning a pregnancy is usually too late for maternity benefits."
+    "brief": "Maternity benefits may have a waiting period, limits and conditions for delivery and newborn cover. Exact terms vary by policy and current rules. Angle: check the waiting period before planning around a benefit; buying after a pregnancy begins may not help with that pregnancy."
   },
   {
     "id": "health-daycare",
     "category": "health",
     "topic": "Day-care procedures: covered without a 24-hour stay",
-    "brief": "Many treatments (dialysis, chemotherapy, cataract, some endoscopies) do not need a 24-hour hospitalisation, and most modern plans list them as day-care procedures. Older or basic plans may not. Angle: check your policy lists day-care treatment, because that is where a lot of real bills are."
+    "brief": "Some treatments, such as dialysis, chemotherapy, cataract procedures or endoscopies, may be covered as day-care procedures without an overnight stay, subject to the policy's list and terms. Do not assume every treatment qualifies. Angle: check the day-care section rather than judging by how long you stayed."
   },
   {
     "id": "health-no-claim-bonus",
     "category": "health",
-    "topic": "No-claim bonus: your cover quietly grows",
-    "brief": "Go a claim-free year and many plans add a percentage to your sum insured, subject to a cap. Some reduce the bonus after a claim. Angle: readers often do not realise their cover is bigger than what they bought, or that using it resets that growth."
+    "topic": "A no-claim bonus can increase your available cover",
+    "brief": "Some plans increase the available sum insured after claim-free periods, subject to a cap. The bonus amount and what happens after a claim vary by policy; it may be reduced rather than reset. Angle: check the current available cover and the exact bonus rules."
   },
   {
     "id": "health-portability",
     "category": "health",
     "topic": "Portability lets you switch insurers without starting over",
-    "brief": "Applying within the renewal window (commonly 30-60 days before renewal, per IRDAI norms) lets you carry accrued waiting-period credit to the new insurer, subject to their acceptance. Let the policy lapse and you may restart from zero. Angle: unhappy with your insurer? Switch properly, do not just stop paying."
+    "brief": "Portability can carry eligible waiting-period credit to a new insurer, subject to the applicable rules and the new insurer's acceptance. Apply within the prescribed window before renewal and keep the existing policy active through the switch. Angle: if you want to move, check the current process rather than simply stopping payment."
   },
   {
     "id": "health-restoration",
     "category": "health",
-    "topic": "Restoration benefit: your sum insured refills",
-    "brief": "If the sum insured is exhausted during the year, a restoration or refill benefit tops it up again, often once, and usually for a different member or a different illness. Some plans offer unlimited refills. Angle: this benefit matters most in a family floater where one claim eats the whole pot."
+    "topic": "Restoration benefit: when your sum insured may refill",
+    "brief": "A restoration benefit may replenish some or all of the sum insured after a claim, subject to its trigger, limits and rules on which later claims can use it. These conditions vary widely. Angle: in a family floater, check whether a refill is available to another member after one large claim."
   },
   {
     "id": "health-super-topup",
     "category": "health",
-    "topic": "The cheapest way to raise your health cover",
-    "brief": "A super top-up sits above a deductible and considers the total of all claims in the year, unlike a plain top-up that looks at each claim separately. Because you self-fund the first layer, the premium is far lower. Angle: for many families, a modest base policy plus a super top-up is smarter than one huge expensive policy."
+    "topic": "A super top-up can increase cover, but check the deductible",
+    "brief": "A super top-up generally applies its deductible to eligible claims accumulated over a policy year, while a top-up may apply it per claim; check each product's wording. The deductible is the layer you must fund or cover elsewhere. Angle: compare this structure and its premium with increasing the base cover; it is not automatically the better choice."
   },
   {
     "id": "health-moratorium",
     "category": "health",
     "topic": "The moratorium period and what it means for you",
-    "brief": "As per IRDAI norms, after a policy has been continuously in force for a specified long period (commonly 60 months), the insurer generally cannot contest the claim except for proven fraud or misrepresentation. Angle: it is one more reason not to let a policy lapse and restart the clock."
+    "brief": "Current IRDAI health-insurance rules provide a 60-month continuous-coverage moratorium. After it, a claim generally cannot be contested for non-disclosure or misrepresentation, except in cases of established fraud; enhanced cover may have separate treatment. Check current regulations and policy terms. Angle: continuity matters, so understand the moratorium rather than assuming it removes every exclusion."
   },
   {
     "id": "health-consumables",
@@ -98,20 +98,20 @@
   {
     "id": "health-domiciliary",
     "category": "health",
-    "topic": "Domiciliary hospitalisation: treatment at home",
+    "topic": "Some policies cover domiciliary hospitalisation at home",
     "brief": "When a patient cannot be moved to a hospital or no bed is available, some plans cover treatment given at home, usually with sub-limits. Angle: a genuinely useful benefit that most buyers never ask about."
   },
   {
     "id": "health-ambulance",
     "category": "health",
-    "topic": "Ambulance charges are part of your cover",
-    "brief": "Road ambulance charges are covered in most plans, often within a limit, and air ambulance is usually capped much lower or excluded. Angle: in an emergency nobody compares plans; make sure this is already in yours."
+    "topic": "Check whether ambulance charges are covered and at what limit",
+    "brief": "Some plans cover road ambulance charges subject to limits and conditions; air ambulance may have different limits or exclusions. Check the policy wording for both. Angle: confirm the benefit before an emergency rather than assuming all ambulance costs are covered."
   },
   {
     "id": "health-ayush",
     "category": "health",
-    "topic": "AYUSH treatment cover and its sub-limit",
-    "brief": "Ayurveda, Yoga, Unani, Siddha and Homeopathy treatment is covered by most plans, but usually as a sub-limit of the sum insured rather than the full amount, and generally only at government or recognised hospitals. Angle: if your family uses AYUSH, check that sub-limit."
+    "topic": "Check the AYUSH cover and any sub-limit in your policy",
+    "brief": "A policy may cover Ayurveda, Yoga, Unani, Siddha and Homeopathy treatment subject to eligibility conditions, limits and hospital requirements. Check the AYUSH section of the wording rather than assuming every treatment or provider is included. Angle: verify the exact benefit if your family uses AYUSH care."
   },
   {
     "id": "health-opd",
@@ -123,37 +123,37 @@
     "id": "health-exclusions",
     "category": "health",
     "topic": "The exclusions page is the most important page",
-    "brief": "Common exclusions include cosmetic surgery, self-inflicted injury, treatment from unqualified practitioners, and certain conditions in the first year or two. Angle: people read the brochure, never the exclusions. That single page decides most claim disputes."
+    "brief": "Exclusions can include specified treatments or circumstances, and waiting periods may apply to some conditions. The details vary by policy. Angle: read the exclusions and waiting-period sections alongside the brochure; they can determine whether a particular claim is payable."
   },
   {
     "id": "health-free-look",
     "category": "health",
-    "topic": "The free-look period is your returns window",
-    "brief": "You can return a newly issued policy within the free-look window, commonly 30 days, if the terms do not match what you were told. Premium is refunded minus proportionate risk and expenses. Angle: it is the one clean exit after buying, and most people never use it."
+    "topic": "The free-look period is a short window to review a new policy",
+    "brief": "Eligible newly issued policies may have a free-look period in which a policyholder can review the terms and request cancellation, subject to the applicable rules and permitted deductions. Check the deadline and refund conditions in the policy documents. Angle: read the contract promptly after it arrives."
   },
   {
     "id": "health-senior-citizens",
     "category": "health",
     "topic": "Buying health cover for parents: what actually matters",
-    "brief": "For parents, look at entry-age limits, co-pay, whether pre-existing conditions are covered after a waiting period, and whether a pre-policy medical check-up is required. Angle: the best time to insure parents is before a diagnosis, not after."
+    "brief": "For parents, compare eligibility, co-pay, pre-existing-condition terms, waiting periods and any medical assessment requirements. A diagnosis may affect availability or terms, so review options early without assuming every condition will be covered. Angle: compare the policy details, not just the premium."
   },
   {
     "id": "health-checkup-benefit",
     "category": "health",
     "topic": "Your policy may include a free annual health check-up",
-    "brief": "Many plans offer a preventive health check-up benefit after a claim-free year, and using it does not always cost you the no-claim bonus. Angle: a benefit people pay for and never claim. Use it and catch things early."
+    "brief": "Some plans include a health check-up benefit, with eligibility, frequency and provider conditions set by the policy. Whether using it affects a no-claim bonus also depends on the plan. Angle: check how to use the benefit instead of letting an included service go unnoticed."
   },
   {
     "id": "health-claim-intimation",
     "category": "health",
-    "topic": "The first 24 hours of a hospitalisation matter most",
-    "brief": "Insurers ask for intimation within a short window, often 24-48 hours for an emergency admission. Save the helpline number and your policy number where you can find them fast. Angle: families lose money on paperwork technicalities, not on coverage."
+    "topic": "Tell your insurer promptly when a hospitalisation happens",
+    "brief": "Policies specify how and when to notify the insurer or TPA about planned and emergency admissions; the process and deadlines can differ. Save the contact details and policy number where family can find them. Angle: know the notification steps, but never delay urgent medical care to complete paperwork."
   },
   {
     "id": "health-sum-insured-too-low",
     "category": "health",
-    "topic": "Is Rs 3-5 lakh still enough health cover?",
-    "brief": "A city ICU or a cardiac procedure can run well past a small sum insured, and medical costs rise faster than general inflation. Angle: do not assert a specific number. Make the point that the cover bought five years ago deserves a fresh look, and that a super top-up is a cheap way to raise it."
+    "topic": "Is your health cover still enough for a major hospital bill?",
+    "brief": "A major hospitalisation can use a large share of the available sum insured, and medical costs change over time. Review the cover against your location, family and finances; compare a higher base sum insured with a top-up only after checking its deductible and terms. Angle: revisit old cover rather than assuming it still fits."
   },
   {
     "id": "health-preventive-vs-curative",
@@ -165,7 +165,7 @@
     "id": "health-employer-cover-gap",
     "category": "health",
     "topic": "Your office cover leaves when you do",
-    "brief": "Employer group health cover is usually cheap and generous but ends on the last day of employment, and it may not cover parents well. A personal policy continues across job changes. Angle: use the office cover, do not depend on it as your only cover."
+    "brief": "Employer group health cover can end or change when employment ends, and terms for parents vary. Check the employer plan's end date and any continuation option. A personal policy is separate and subject to its own terms. Angle: use office cover, but know what happens when you change jobs."
   },
   {
     "id": "health-second-opinion",
@@ -177,25 +177,25 @@
     "id": "term-human-life-value",
     "category": "term",
     "topic": "How much term cover does your family actually need?",
-    "brief": "One common method is human life value: annual income multiplied by the years left until retirement, plus outstanding loans, minus existing assets and cover. Angle: most people insure for a round number instead of doing this one simple sum."
+    "brief": "Estimate the income your dependants would need to replace, account for how long they may rely on it, then consider liabilities, savings and existing cover. A useful estimate depends on household expenses and assumptions; a simple income-times-years shortcut is not a precise valuation. Angle: look beyond a round number and make the assumptions visible."
   },
   {
     "id": "term-cover-multiple",
     "category": "term",
     "topic": "The 10-15x income starting point for term cover",
-    "brief": "A common rule of thumb is 10-15 times annual income, plus home and personal loans, and more if you are the only earner. Angle: it is a starting point, not a formula. The real question is what your family's monthly expenses would look like without your income."
+    "brief": "A 10-15-times-income estimate is sometimes used as a starting point, not a universal recommendation. Consider dependants, household expenses, debts, savings and existing cover, taking care not to count the same need twice. Angle: ask what your family would need if your income stopped."
   },
   {
     "id": "term-vs-endowment",
     "category": "term",
-    "topic": "Why mixing insurance and investing usually fails at both",
-    "brief": "Term insurance gives a large cover for a small premium. Endowment or traditional plans charge much more for a small cover and bundle a modest return. Buying a cheap term plan and investing the difference separately is usually clearer. Angle: explain, do not sneer. Some people value the discipline of a bundled product."
+    "topic": "Term cover and investing do different jobs",
+    "brief": "Term cover and savings-oriented life policies combine protection and savings differently. Compare the premium, guaranteed and non-guaranteed benefits, policy duration and your need for cover; do not assume one structure is best for everyone. Angle: explain the trade-offs without dismissing why someone may prefer a bundled product."
   },
   {
     "id": "term-premium-factors",
     "category": "term",
     "topic": "What decides your term insurance premium",
-    "brief": "Age, health and medical history, smoking or tobacco use, income proof, the cover amount and the policy term all move the premium. Angle: of these, age and smoking are the two you can still act on today."
+    "brief": "Age, health and medical history, tobacco use, income documentation, cover amount and policy term can affect underwriting and premium. Age cannot be changed, and health details should be disclosed accurately. Angle: understand which factors you can control and never hide information to seek a lower quote."
   },
   {
     "id": "term-buy-young",
@@ -207,7 +207,7 @@
     "id": "term-riders",
     "category": "term",
     "topic": "Riders: small add-ons with a specific job",
-    "brief": "Common term riders include accidental death benefit, critical illness, and waiver of premium. Each covers a narrow situation and adds to the premium. Angle: buy the rider for a risk you actually carry, not because it is offered at the last screen."
+    "brief": "Common term riders include accidental death benefit, critical illness and waiver of premium. Each has its own trigger, definitions, exclusions and cost. Angle: compare the wording with a risk you actually want covered instead of adding a rider just because it is offered."
   },
   {
     "id": "term-critical-illness-rider",
@@ -219,13 +219,13 @@
     "id": "term-waiver-of-premium",
     "category": "term",
     "topic": "What happens to your policy if you cannot pay?",
-    "brief": "A waiver-of-premium rider keeps the policy running if you are disabled or critically ill, subject to the policy's own definition of disability. Angle: the scenario nobody plans for is the one where income stops but premiums are still due."
+    "brief": "A waiver-of-premium rider may waive future premiums after a specified event, such as a defined disability or illness, if the policy's conditions are met. The trigger and evidence requirements vary. Angle: check what happens to the policy if the covered event stops your income."
   },
   {
     "id": "term-accidental-death",
     "category": "term",
     "topic": "The accidental death benefit, and when it applies",
-    "brief": "This rider pays an extra sum if death is caused by an accident, as defined in the policy, and adds only a modest amount to the premium. Angle: it is narrow, but the situations it covers are exactly the ones a young family is least prepared for."
+    "brief": "This rider may pay an additional benefit if death meets the policy's definition of accidental death and all conditions are satisfied. It is separate from the base death benefit and has exclusions. Angle: check the definition and exclusions before deciding whether the add-on fits."
   },
   {
     "id": "term-claim-settlement-ratio",
@@ -237,7 +237,7 @@
     "id": "term-income-proof",
     "category": "term",
     "topic": "Why the insurer caps your cover at your income",
-    "brief": "Insurers limit the cover to a multiple of documented income to guard against misuse. Salaried buyers show salary slips and Form 16; self-employed buyers often need ITR and bank statements. Angle: self-employed readers are frequently caught out here, so plan the paperwork."
+    "brief": "Insurers assess requested cover against documented income and other underwriting information; the amount and documents required vary. Salaried applicants may be asked for payslips or tax documents, while self-employed applicants may need income and business records. Angle: check the insurer's requirements early, especially if your income is irregular."
   },
   {
     "id": "term-medical-tests",
@@ -248,32 +248,32 @@
   {
     "id": "term-nominee",
     "category": "term",
-    "topic": "The nominee line most people fill in carelessly",
-    "brief": "A nominee is the person who receives the claim. It should be updated after marriage, a child, or a separation, and naming a minor needs a guardian's details. Angle: the payout is the whole point of the policy, and this is the one field that decides who gets it smoothly."
+    "topic": "Your term insurance nominee: keep the details current",
+    "brief": "A nominee is named to receive policy proceeds from the insurer, but who is ultimately entitled to the money can depend on applicable law and the nominee's relationship to the policyholder. Review nominations after major life changes; naming a minor may require an appointee. Angle: keep the details current and get advice for complex family situations."
   },
   {
     "id": "term-section-80c",
     "category": "term",
     "topic": "The tax angle on term insurance premiums",
-    "brief": "Term premiums can qualify for deduction under Section 80C within the prescribed annual limit, and death benefits are generally tax-free for the nominee. Rules and limits change, so confirm with a tax advisor. Angle: do not let the tax benefit be the reason you buy. Buy the cover; note the tax as a side benefit."
+    "brief": "Eligible life insurance premiums may qualify for Section 80C deductions subject to statutory conditions and limits, generally under the old tax regime rather than the default new regime. Death-benefit tax treatment also depends on current rules and policy conditions. Angle: verify current tax treatment with a qualified advisor; do not buy cover solely for a deduction."
   },
   {
     "id": "term-not-an-investment",
     "category": "term",
-    "topic": "You will probably never use your term policy",
-    "brief": "A term plan pays only on death during the term, so the healthy majority never claim it. That is not a flaw, it is the product: a small premium buys a large, immediate cover. Angle: reframe the 'wasted money' feeling that stops people from buying it."
+    "topic": "A term policy is protection, not a payout you should hope to use",
+    "brief": "A basic term plan pays a death benefit if the insured dies during the policy term, subject to the contract. A plan that reaches its end without a claim may not pay a maturity benefit. Angle: the intended outcome is that the family never needs the death benefit."
   },
   {
     "id": "term-limited-pay",
     "category": "term",
-    "topic": "Limited-pay term plans: pay for 10 years, stay covered for 30",
-    "brief": "A limited-pay option concentrates the premium into fewer years while the cover continues, so the annual premium is higher but you are not paying in your 50s. Angle: useful when income is high now and you want the commitment to end early."
+    "topic": "Limited-pay term plans: pay for a set period, stay covered longer",
+    "brief": "A limited-pay option concentrates premiums into a shorter chosen payment period while cover may continue for longer. The annual premium and payment end date depend on the plan and option selected. Angle: compare total premiums and the payment schedule with regular-pay cover before choosing."
   },
   {
     "id": "term-increasing-cover",
     "category": "term",
     "topic": "Your cover should grow when your life does",
-    "brief": "Some plans allow an increase in cover at milestones such as marriage, the birth of a child or a new home loan, sometimes without fresh medicals. Angle: cover bought at 28 rarely matches the liabilities you carry at 38."
+    "brief": "Some plans offer ways to increase cover at specified life events or policy milestones, subject to eligibility, limits and underwriting terms. Do not assume an increase is available or that fresh medical information will not be required. Angle: check how the cover can change as your responsibilities grow."
   },
   {
     "id": "term-cover-till-when",
@@ -284,98 +284,98 @@
   {
     "id": "term-both-spouses",
     "category": "term",
-    "topic": "If both of you earn, both of you need cover",
+    "topic": "If both of you earn, review cover for both incomes",
     "brief": "Households with two incomes often insure only one earner, but the family budget depends on both. Cover each earning spouse for their own contribution, and consider replacing unpaid care work at home too. Angle: a two-income family with one policy is only half protected."
   },
   {
     "id": "term-reinstatement",
     "category": "term",
     "topic": "What happens if a term premium bounces?",
-    "brief": "If a premium is missed the policy can lapse, and most insurers allow revival within a window by paying arrears, sometimes with fresh health declarations. Angle: a lapsed policy is not automatically gone, but the clock and the health questions come back."
+    "brief": "A missed premium can put a policy at risk of lapse after any applicable grace period. Revival options, deadlines, unpaid amounts and any health information required depend on the policy and insurer. Angle: contact the insurer promptly rather than assuming a lapsed policy can be restored on the same terms."
   },
   {
     "id": "term-trop",
     "category": "term",
     "topic": "Term with return of premium: is it worth it?",
-    "brief": "Return-of-premium term plans refund premiums if you outlive the term, but the premium is substantially higher than plain term. Angle: you are essentially paying the insurer more to keep your own money. Often, plain term plus a separate investment does better, but the reader should decide."
+    "brief": "A return-of-premium option may refund specified premiums if the policy reaches its stated end conditions; exclusions and the refund amount vary. Compare its total cost and benefits with plain term cover and a separate savings plan, including the risks and assumptions of that plan. Angle: make the trade-off clear without promising which option will perform better."
   },
   {
     "id": "term-suicide-clause",
     "category": "term",
     "topic": "The clause in your term policy nobody reads",
-    "brief": "Most policies do not pay the full death benefit if death by suicide occurs within the first 12 months, though premiums are usually returned to the nominee. Angle: handle this with care and no drama. It is a factual clause about how a claim is treated, not a moral statement."
+    "brief": "Life policies can have specific terms for suicide-related claims, including conditions that depend on the policy type, issue date and applicable rules. The payable amount and timing are not uniform. Angle: explain calmly that readers should check the exact clause rather than relying on a general statement."
   },
   {
     "id": "term-hide-smoking",
     "category": "term",
-    "topic": "Declaring smoking costs a little now; hiding it costs everything later",
-    "brief": "Tobacco use raises premiums, and insurers may test for it. A claim can be contested if a material fact was not disclosed. Angle: the premium difference is small compared to a rejected claim for the family."
+    "topic": "Declare tobacco use on your term application; do not risk a misstatement",
+    "brief": "Insurers may ask about smoking or other tobacco use and may assess it when setting terms or premiums. Answer accurately; a material omission can create problems when a claim is reviewed. Angle: a lower quote is not worth submitting inaccurate health information."
   },
   {
     "id": "travel-schengen",
     "category": "travel",
     "topic": "Flying to Europe? The visa rule that decides your insurance",
-    "brief": "Schengen visa applications require travel medical insurance with a minimum medical cover of about 30,000 euros, valid across the Schengen area and covering repatriation. Angle: a practical, high-intent topic for anyone planning a Europe trip."
+    "brief": "Schengen visa applications generally require travel medical insurance with at least EUR 30,000 cover, valid across the Schengen area and covering emergency medical care and repatriation. Verify current consulate requirements and the policy wording before applying. Angle: a practical check for anyone planning a Europe trip."
   },
   {
     "id": "travel-medical-emergency",
     "category": "travel",
     "topic": "A hospital abroad can cost more than the whole trip",
-    "brief": "Travel medical insurance covers overseas hospitalisation, emergency treatment and often medical evacuation, which can be very expensive. Angle: keep the 24x7 assistance number and the policy copy offline on your phone before you fly."
+    "brief": "Travel policies may cover eligible overseas emergency treatment and medical evacuation, subject to the plan's limits, exclusions and assistance process. Check what is covered and save the insurer's assistance number and policy details offline before departure. Angle: prepare for the process before you need it."
   },
   {
     "id": "travel-trip-cancellation",
     "category": "travel",
-    "topic": "Trip cancellation cover only pays for listed reasons",
-    "brief": "Cancellation benefits reimburse non-refundable costs when the reason is covered, such as illness, a death in the family, or certain travel disruptions, and documents are required. Angle: a change of mind is not a covered reason, and this misunderstanding causes most travel claim disputes."
+    "topic": "Trip cancellation cover depends on the reason",
+    "brief": "Cancellation benefits may reimburse eligible non-refundable costs for reasons listed in the policy, with evidence requirements and exclusions. A change of mind is not automatically covered. Angle: check the covered-reasons list before assuming a cancelled trip will be reimbursed."
   },
   {
     "id": "travel-baggage-loss",
     "category": "travel",
-    "topic": "Lost baggage claims fail on paperwork",
-    "brief": "Baggage cover usually has sub-limits per bag and per item, and it requires an airline Property Irregularity Report plus receipts for expensive items. Angle: file the airline report at the airport before you leave, because that single piece of paper decides the claim."
+    "topic": "Lost baggage? Ask the airline what report your insurer will need",
+    "brief": "Baggage cover may have limits per bag or item, and the insurer may ask for an airline report, receipts or other proof. Report the loss promptly and check the policy's claim requirements before leaving the airport. Angle: keep the evidence the insurer asks for instead of discovering the paperwork gap later."
   },
   {
     "id": "travel-passport-loss",
     "category": "travel",
     "topic": "If you lose your passport in a foreign country",
-    "brief": "Some travel plans cover the cost of replacing a lost passport and emergency travel to get a new one, usually within a limit. Angle: it is a rarely used benefit that is worth a lot in the exact moment you need it."
+    "brief": "Some travel plans may cover specified costs related to replacing a lost passport, subject to limits, exclusions and proof requirements. Check the policy and contact the local authorities or consulate for replacement steps. Angle: know both the practical process and what the policy may reimburse."
   },
   {
     "id": "travel-flight-delay",
     "category": "travel",
     "topic": "Flight delay compensation, and the ceiling on it",
-    "brief": "Delay benefits usually start after a specified number of hours and pay a fixed amount per day up to a cap, with the airline's own compensation counted separately. Angle: read the delay threshold before you buy; some policies start much later than others."
+    "brief": "A travel policy may offer a delay benefit after a stated threshold, with payment limits and documentation requirements. The trigger and amount vary by plan. Angle: compare the actual delay threshold and proof requirements instead of assuming every delay qualifies."
   },
   {
     "id": "travel-adventure-sports",
     "category": "travel",
     "topic": "The trek was fun until it needed a helicopter",
-    "brief": "Adventure activities such as trekking at altitude, skiing, rafting and scuba are often excluded from standard travel insurance unless a specific add-on is bought. Angle: for readers planning a Himalayan trek or a diving holiday, this is the detail that decides whether a rescue is covered."
+    "brief": "Some travel policies exclude or limit activities such as high-altitude trekking, skiing, rafting or scuba unless specific cover is included. Definitions, altitude limits and rescue terms vary. Angle: check the exact activity and evacuation wording before booking an adventure trip."
   },
   {
     "id": "travel-student",
     "category": "travel",
     "topic": "Student travel insurance is not the same as a holiday plan",
-    "brief": "Student plans are built around university medical requirements, longer durations, and extras like study interruption or sponsor protection. Angle: for a child going abroad to study, a tourist policy is the wrong tool."
+    "brief": "Some student travel plans are designed for longer stays and may include benefits that a short holiday policy does not. University requirements, eligible duration and benefits vary. Angle: compare the plan with the student's destination, course and institution requirements instead of assuming a tourist policy fits."
   },
   {
     "id": "travel-senior-travellers",
     "category": "travel",
     "topic": "Travel cover for parents going abroad to visit family",
-    "brief": "Senior travellers often face higher premiums, age caps, and pre-existing conditions excluded unless bought as a specific add-on. Angle: for grandparents flying out for a new grandchild, buy the policy early and declare the conditions."
+    "brief": "Travel policies can have age eligibility, pricing and pre-existing-condition terms that differ for senior travellers. Check the age limits and medical exclusions, disclose conditions accurately and compare available options before booking. Angle: plan early for a parent visiting family abroad."
   },
   {
     "id": "travel-single-vs-multi-trip",
     "category": "travel",
     "topic": "Frequent flyer? A single-trip policy may be the wrong buy",
-    "brief": "Annual multi-trip cover allows several journeys within a year, usually with a cap on the number of days per trip, and works out cheaper beyond roughly two or three trips. Angle: a simple arithmetic check that saves money."
+    "brief": "Annual multi-trip cover can suit people taking several journeys, but policies may cap the length of each trip and limit eligible destinations or benefits. Compare its total premium and conditions with separate single-trip policies for your actual travel pattern. Angle: count your trips and check the per-trip limit before choosing."
   },
   {
     "id": "travel-claim-documents",
     "category": "travel",
     "topic": "What a travel claim actually needs from you",
-    "brief": "Typically an airline report or police complaint, boarding passes, medical reports and diagnostic records, and original bills and receipts. Angle: photographs of every document before you leave the country are cheap insurance."
+    "brief": "Depending on the claim, an insurer may request an airline report or police complaint, boarding passes, medical records, bills or receipts. Check the policy's list, keep copies and submit documents in the required format. Angle: photograph important paperwork so you have a backup while travelling."
   },
   {
     "id": "travel-pre-existing-abroad",
@@ -387,79 +387,79 @@
     "id": "travel-buy-before-you-fly",
     "category": "travel",
     "topic": "When to buy travel insurance relative to your booking",
-    "brief": "Buying early can extend cancellation protection over the period before departure, while buying at the last minute may still cover medical emergencies but not much else. Angle: the policy is cheap; the mistake is buying it after the first disruption."
+    "brief": "Buying a policy earlier may provide cancellation cover for eligible events before departure, depending on when cover begins and the policy terms. Buying after an event occurs will not make that event covered. Angle: check the cover start date and listed reasons when you book, not after plans change."
   },
   {
     "id": "claims-first-24-hours",
     "category": "claims",
-    "topic": "What to do in the first hour of a medical emergency",
-    "brief": "Save the insurer helpline and your policy number on your phone, tell the hospital you have insurance and want cashless, and ask the hospital insurance desk to start pre-authorisation. Angle: a short, practical checklist. People are calmer when they have a list."
+    "topic": "Medical emergency? Know the first insurance steps once care is underway",
+    "brief": "Prioritise urgent medical care. When practical, tell the hospital you have insurance, ask about its cashless process and contact the insurer or TPA using the policy details. The hospital and insurer can explain the next steps. Angle: prepare a short checklist in advance without letting paperwork delay care."
   },
   {
     "id": "claims-cashless-preauthorisation",
     "category": "claims",
     "topic": "How cashless admission actually gets approved",
-    "brief": "You show your health card at the hospital insurance desk, the hospital sends a pre-authorisation request to the insurer or TPA, and approval usually comes with a sanctioned amount that can be revised later. Angle: mention that approval is not a claim settlement, and the final bill is still reviewed."
+    "brief": "For an eligible cashless admission, the hospital submits a pre-authorisation request to the insurer or TPA. An initial approval may be limited or revised as treatment and bills change, and the final settlement remains subject to policy terms. Cashless availability and paperwork depend on the hospital and insurer. Angle: approval is not a promise that every final-bill item will be paid."
   },
   {
     "id": "claims-planned-vs-emergency",
     "category": "claims",
     "topic": "Planned surgery means planning the paperwork too",
-    "brief": "For planned admissions, pre-authorisation is usually requested several days in advance, while emergency admissions need intimation within hours. Angle: giving readers this distinction before they need it prevents the most common cashless delay."
+    "brief": "For planned admissions, check the insurer's pre-authorisation process and submit the request within its stated timeframe. For emergencies, follow the policy's notification process as soon as practical after urgent care is arranged. Deadlines vary. Angle: know the two processes before you need them."
   },
   {
     "id": "claims-document-checklist",
     "category": "claims",
     "topic": "The document checklist that decides your reimbursement",
-    "brief": "Commonly required: discharge summary, final hospital bill, payment receipts, prescriptions, investigation reports, doctor's advice, ID proof, and bank details. Originals are usually needed. Angle: give readers a list they can screenshot and keep."
+    "brief": "Depending on the claim, an insurer may request the discharge summary, final bill, receipts, prescriptions, investigation reports, doctor's advice, identity details and bank information. Requirements and whether originals are needed vary. Angle: use the insurer's checklist, keep copies and submit documents in the requested format."
   },
   {
     "id": "claims-tpa-vs-insurer",
     "category": "claims",
     "topic": "Who is the TPA in your health policy?",
-    "brief": "A Third Party Administrator handles claims administration and the network hospital list for the insurer, but the risk and the final decision sit with the insurer. Angle: this matters when a claim is delayed, because escalation does not stop at the TPA."
+    "brief": "A Third Party Administrator may handle claims administration and cashless coordination on an insurer's behalf. The insurer remains responsible for the policy and claim decision. Angle: if a claim is delayed, understand the TPA's role and the insurer's grievance route."
   },
   {
     "id": "claims-rejection-reasons",
     "category": "claims",
     "topic": "Why health claims actually get rejected",
-    "brief": "The most common reasons are non-disclosure of a pre-existing condition, a claim made before a waiting period was served, treatment listed as an exclusion, and incomplete or mismatched documents. Angle: almost all of these are avoidable at the buying stage, not the claiming stage."
+    "brief": "A claim can be affected by non-disclosure, an unserved waiting period, an exclusion, eligibility terms or missing and inconsistent documents. The reason depends on the case and policy. Angle: accurate disclosure and knowing the wording can prevent some avoidable surprises, but not every claim issue is within the policyholder's control."
   },
   {
     "id": "claims-partial-settlement",
     "category": "claims",
     "topic": "Why the claim paid less than the bill",
-    "brief": "A part of the bill may be disallowed as non-payable, or reduced through proportionate deduction for a room category above the limit, or capped by a sub-limit. The insurer's claim settlement sheet shows the breakdown. Angle: ask for that sheet and read it line by line. It is explainable, not arbitrary."
+    "brief": "A payment may be lower than the bill because of non-payable items, policy limits, cost-sharing or other terms. Ask the insurer for an itemised settlement or deduction explanation and compare it with the wording. Angle: understand each deduction before deciding whether to ask a question or raise a grievance."
   },
   {
     "id": "claims-grievance-redressal",
     "category": "claims",
     "topic": "Your rights when a claim goes wrong",
-    "brief": "The path is usually the insurer's grievance redressal officer first, then IRDAI's grievance portal, and then the Insurance Ombudsman for eligible complaints, all free of cost. Angle: most people stop at an angry phone call. There is a proper, free escalation ladder."
+    "brief": "Start with the insurer's grievance process. If the issue remains unresolved, current IRDAI complaint channels and the Insurance Ombudsman may be available, subject to eligibility and process requirements. Check the latest official steps; avoid relying only on an informal phone call. Angle: there is a documented escalation route."
   },
   {
     "id": "claims-waiting-period-mistake",
     "category": "claims",
-    "topic": "The most expensive mistake in health insurance",
-    "brief": "Buying a policy and claiming in the second month, before the initial waiting period ends, is one of the most common rejections. Angle: it is not the insurer being unfair; it is the contract being read too late."
+    "topic": "Claiming before the relevant waiting period ends can catch you by surprise",
+    "brief": "Some conditions or treatments may have waiting periods that continue after the initial waiting period. Whether a claim is payable depends on the condition, policy wording and applicable rules. Angle: check the specific waiting-period clause rather than assuming every condition is covered after the first month."
   },
   {
     "id": "claims-never-lapse",
     "category": "claims",
     "topic": "Never let your health policy lapse for a missed payment",
-    "brief": "A lapsed policy, especially one with waiting periods served over years, can mean restarting those clocks on a new policy, and it may need fresh underwriting. Angle: set a reminder, enable auto-pay, and treat the renewal date like an EMI date."
+    "brief": "If a policy is not renewed within the applicable grace period, continuity and waiting-period credits may be affected, and a new application may involve fresh underwriting. Confirm the status with the insurer promptly if a payment is missed. Angle: set a renewal reminder and do not assume an old policy remains active."
   },
   {
     "id": "money-protection-first",
     "category": "money",
     "topic": "Protection comes before wealth building",
-    "brief": "A single hospitalisation or the loss of an earner can wipe out years of saving. Insurance is what keeps the plan intact when life interrupts it. Angle: frame insurance as the foundation of a financial plan, not a product to be argued about. Warm, not preachy."
+    "brief": "A major medical bill or loss of income can put pressure on a family's savings. Insurance may transfer specified risks under the policy, while savings serve other needs. Angle: frame protection as one part of a financial plan, not a guarantee against every setback. Warm, not preachy."
   },
   {
     "id": "money-healthcare-inflation",
     "category": "money",
     "topic": "Healthcare costs do not rise at the same pace as everything else",
-    "brief": "Medical inflation has generally run ahead of general inflation in India, so hospital bills grow faster than salaries do. Angle: do not quote a specific figure. Make the point that a cover fixed years ago is quietly shrinking in real terms."
+    "brief": "Medical costs can change over time, so a sum insured chosen years ago may no longer fit a family's needs. Review cover against current local treatment costs, savings and other protection. Angle: revisit the adequacy of old cover without relying on an unsourced inflation figure."
   },
   {
     "id": "money-review-milestones",
@@ -477,13 +477,13 @@
     "id": "money-insurance-vs-investment",
     "category": "money",
     "topic": "Insurance and investment are two different jobs",
-    "brief": "Insurance transfers a risk you cannot afford to carry; investments grow money over time. Asking one product to do both usually weakens both. Angle: explain the split simply. Insurance protects the plan; investing builds it."
+    "brief": "Insurance transfers specified risks under a contract; investments aim to grow money and can involve risk. A product combining both should be compared on its own costs, guarantees and terms. Angle: explain the different jobs without assuming a combined product is right or wrong for everyone."
   },
   {
     "id": "money-cheap-premium-trap",
     "category": "money",
     "topic": "The cheapest premium is not the cheapest policy",
-    "brief": "A low premium often comes with co-pay, room-rent caps, sub-limits, or a long list of excluded conditions. Those only surface at claim time. Angle: compare the cover and the conditions, then look at the price. Same cover, then price."
+    "brief": "A lower premium can reflect differences in co-pay, room eligibility, sub-limits, exclusions or other terms; it does not always mean those features were trimmed. Angle: compare the cover and conditions first, then compare price for like-for-like policies."
   },
   {
     "id": "money-buy-before-you-need",
@@ -512,20 +512,20 @@
   {
     "id": "myth-cheapest-is-best",
     "category": "myth",
-    "topic": "Myth: the cheapest plan is the best plan",
-    "brief": "A lower premium usually means something was trimmed: co-pay, sub-limits, room caps, or narrower coverage. Angle: you are buying protection, not a price. Bust the myth and point to what to compare instead."
+    "topic": "Myth: the cheapest plan is automatically the best plan",
+    "brief": "A lower premium does not by itself show whether a policy is better or worse; compare co-pay, sub-limits, room eligibility, exclusions and other terms. Angle: you are buying protection, not a price. Bust the myth and point to what to compare instead."
   },
   {
     "id": "myth-insurers-do-not-pay",
     "category": "myth",
     "topic": "Myth: insurance companies never pay claims",
-    "brief": "Insurers publish claim settlement data and most claims are paid. A large share of disputes trace back to non-disclosure, waiting periods and exclusions. Angle: bust the myth without defending insurers blindly. The lesson is disclosure and paperwork."
+    "brief": "Insurers publish claim data, but aggregate figures do not predict the outcome of an individual claim. Claims are assessed against the policy, disclosures and evidence, and disputes can have different causes. Angle: challenge the blanket claim without defending insurers blindly; focus on the wording and the stated reason for a decision."
   },
   {
     "id": "myth-office-cover-is-enough",
     "category": "myth",
     "topic": "Myth: my company already covers me, so I am done",
-    "brief": "Employer cover usually ends with the job, is often modest, and may not extend well to parents. A personal policy continues across job changes. Angle: use both. The office cover is a benefit, not a plan."
+    "brief": "Employer cover can end or change when employment ends, and terms for parents vary. Check the employer plan's end date and any continuation option. A personal policy is separate and subject to its own terms. Angle: use office cover, but know what happens when you change jobs."
   },
   {
     "id": "myth-young-people-do-not-need-it",
@@ -543,18 +543,318 @@
     "id": "myth-child-plan-is-investment",
     "category": "myth",
     "topic": "Myth: a child plan is the best way to save for your child",
-    "brief": "Child plans bundle a small insurance cover with an investment component, and the returns usually deserve a side-by-side comparison with a term plan plus a separate investment. Angle: no blanket verdict. Encourage the comparison."
+    "brief": "Child plans can combine insurance and savings or investment features, with terms and potential returns varying by product. Compare the benefits, costs, guarantees and risks with separate protection and savings options. Angle: no blanket verdict; encourage a like-for-like comparison."
   },
   {
     "id": "myth-claims-are-rejected-randomly",
     "category": "myth",
     "topic": "Myth: claims are rejected at random",
-    "brief": "Rejections follow the contract: disclosure, waiting periods and exclusions. Insurers have to state a reason. Angle: bust the myth and hand the reader the three things that actually control the outcome."
+    "brief": "A claim decision should be read alongside the policy wording, disclosures, waiting periods and exclusions. If the reason is unclear, request a written explanation and use the insurer's grievance process. Angle: replace the idea of randomness with a practical way to understand and question a decision."
   },
   {
     "id": "myth-buying-online-is-cheaper",
     "category": "myth",
     "topic": "Myth: buying insurance online is always cheaper",
-    "brief": "The price for the same product is generally the same, but the cover offered by cheap-looking plans can differ widely, and there is nobody to call at claim time. Angle: the real difference is guidance and service, not a discount. Do not push the reader either way."
+    "brief": "Prices and distribution arrangements can vary by product and sales channel. Compare the exact policy wording, benefits, exclusions, service and total price rather than assuming an online quote is always cheaper or better. Angle: help readers compare like for like without pushing them toward or away from online buying."
+  },
+  {
+    "id": "health-policy-schedule-check",
+    "category": "health",
+    "topic": "Your health policy schedule has a mistake? Get it corrected before a claim",
+    "brief": "The schedule records key details such as insured names, dates, cover and policy period. A mismatch can create avoidable questions during a claim. Ask the insurer to correct errors and keep the updated schedule. Angle: a quick document check now can prevent confusion later."
+  },
+  {
+    "id": "health-cashless-final-bill",
+    "category": "health",
+    "topic": "Cashless approved? The final bill can still change",
+    "brief": "A cashless pre-authorisation is based on the information and estimate available at that point. Final settlement is still subject to the policy wording, eligible expenses, limits and the final bill. Angle: approval is helpful, but it is not a promise that every line will be paid."
+  },
+  {
+    "id": "health-multiple-policies-one-bill",
+    "category": "health",
+    "topic": "Have two health policies? One hospital bill does not mean two full payouts",
+    "brief": "Indemnity health policies generally reimburse eligible expenses rather than paying twice for the same bill; fixed-benefit policies work differently. Disclose other policies and ask the insurers how to coordinate a claim under their terms. Angle: know what kind of cover you hold and how its claim process works before admission."
+  },
+  {
+    "id": "health-newborn-enrolment",
+    "category": "health",
+    "topic": "New baby at home? Check whether your health policy added them",
+    "brief": "Newborn eligibility, cover start dates and enrolment deadlines vary by policy. Do not assume a baby is automatically covered because a parent has a policy. Contact the insurer, check the wording and get the updated schedule. Angle: one important admin task for the first weeks at home."
+  },
+  {
+    "id": "health-network-status-check",
+    "category": "health",
+    "topic": "Check your hospital's cashless status before you need it",
+    "brief": "Insurer and TPA hospital networks can change. Confirm the hospital's current status with the insurer or TPA, especially before planned treatment, and know the reimbursement process as a backup. Angle: a two-minute check beats discovering a network change at admission."
+  },
+  {
+    "id": "health-renewal-four-checks",
+    "category": "health",
+    "topic": "Before renewing health cover, check more than the premium",
+    "brief": "Review who is insured, the sum insured, the hospital network and any policy wording or benefit changes shown in the renewal documents. Ask the insurer about anything unclear before paying. Angle: renewal is a chance to check the protection, not just complete a payment."
+  },
+  {
+    "id": "term-group-cover-job-change",
+    "category": "term",
+    "topic": "Leaving a job? Check when your group life cover ends",
+    "brief": "Employer-provided life cover depends on the employer's group policy and may end when employment ends. Check the actual end date and whether any continuation option exists; do not assume it transfers to your next job. Angle: put the cover check on your job-change checklist."
+  },
+  {
+    "id": "term-home-loan-life-cover",
+    "category": "term",
+    "topic": "A new home loan changes the cover your family may need",
+    "brief": "A home loan adds a liability, but the right life cover also depends on income, dependants, savings and other obligations. Do not assume the loan amount alone determines the answer. Angle: review the family plan when a major liability is added."
+  },
+  {
+    "id": "term-disability-benefit-check",
+    "category": "term",
+    "topic": "Term cover and disability cover protect against different events",
+    "brief": "A basic term policy is designed around the insured person's death benefit. Disability or income-related benefits depend on specific riders or separate cover and their definitions. Angle: read what event triggers each benefit instead of assuming one policy covers every disruption."
+  },
+  {
+    "id": "term-family-policy-access",
+    "category": "term",
+    "topic": "Could your family find your term policy if they needed it?",
+    "brief": "Keep the insurer's name, policy details, premium status and claim contact information somewhere your trusted family member can find them securely. Do not share passwords or sensitive documents publicly. Angle: a policy only helps if the people it protects know where to start."
+  },
+  {
+    "id": "travel-credit-card-cover",
+    "category": "travel",
+    "topic": "Relying on credit-card travel insurance? Check these details first",
+    "brief": "Card-linked travel benefits can have eligibility conditions, trip requirements, limits, exclusions and restrictions on who is covered. Read the benefit terms and confirm whether medical expenses and your planned activities are included. Angle: a card benefit may help, but do not assume it replaces a travel policy."
+  },
+  {
+    "id": "travel-save-assistance-number",
+    "category": "travel",
+    "topic": "Save your travel insurer's emergency number before take-off",
+    "brief": "Travel policies often provide an assistance contact for emergencies, but the services and process vary by plan. Save the number offline and check the policy for when to call before arranging help, where practical. Angle: do the small preparation while you have Wi-Fi, not during a crisis."
+  },
+  {
+    "id": "travel-lost-phone-cover",
+    "category": "travel",
+    "topic": "Does your travel insurance cover a lost phone?",
+    "brief": "Cover for phones and other valuables depends on the policy's definition of loss, exclusions, limits and proof requirements. Check those details before travelling and keep purchase or ownership records where available. Angle: do not assume baggage cover automatically means every gadget is covered."
+  },
+  {
+    "id": "claims-cashless-preauth-denial",
+    "category": "claims",
+    "topic": "Cashless pre-authorisation denied? Find out what was actually declined",
+    "brief": "A decision on a cashless request is not always the same as a final decision on a later claim. Ask the insurer or TPA for the reason in writing, check the policy terms and ask the hospital about the available next steps. Angle: get clarity before assuming there is no route forward."
+  },
+  {
+    "id": "claims-requested-documents",
+    "category": "claims",
+    "topic": "Insurer asked for more claim documents? Get the exact list",
+    "brief": "When an insurer requests more information, confirm which documents are needed, how to submit them and any stated deadline. Keep copies and proof of submission, and use the claim reference in follow-ups. Angle: a clear checklist is better than sending papers by guesswork."
+  },
+  {
+    "id": "claims-emergency-nonnetwork",
+    "category": "claims",
+    "topic": "At a non-network hospital? Confirm cashless eligibility and keep every claim document",
+    "brief": "Cashless treatment may be available at some non-network hospitals under insurer-specific arrangements, but it should be confirmed with the insurer. If paying first, reimbursement may be possible subject to the policy. Keep bills, prescriptions, reports and discharge papers, and notify the insurer as soon as practical. Angle: verify the route and preserve the records."
+  },
+  {
+    "id": "claims-call-paper-trail",
+    "category": "claims",
+    "topic": "For every insurance claim call, save the date and reference number",
+    "brief": "A simple record of dates, contact channels, reference numbers and requested next steps makes claim follow-up clearer. Keep messages and submission receipts with the claim documents. Angle: a calm paper trail is more useful than trying to remember who said what."
+  },
+  {
+    "id": "money-renewal-premium-increase",
+    "category": "money",
+    "topic": "Health renewal premium went up? Check what changed before cutting cover",
+    "brief": "A renewal amount can reflect factors such as age, policy terms or a change shown in the renewal notice; the reason depends on the policy. Read the notice, ask the insurer for an explanation and compare like-for-like cover before making changes. Angle: react to the details, not just the headline price."
+  },
+  {
+    "id": "health-cover-non-earning-spouse",
+    "category": "health",
+    "topic": "The family member without a salary still needs health cover",
+    "brief": "Healthcare costs do not depend on whether someone earns an income. Check that a stay-at-home spouse is included in the policy and understand whether the cover is shared or individual. Angle: protecting the household also means protecting the person doing unpaid work."
+  },
+  {
+    "id": "myth-cashless-means-zero-payment",
+    "category": "myth",
+    "topic": "Myth: cashless treatment means you pay nothing at the hospital",
+    "brief": "Cashless settlement is subject to the policy and may leave the patient responsible for co-payments, deductibles, non-payable items or expenses beyond limits. Angle: explain that cashless changes how an eligible bill is settled; it does not automatically make every expense free."
+  },
+  {
+    "id": "health-pre-hospitalisation-bills",
+    "category": "health",
+    "topic": "Tests before admission? Keep the referral and receipts together",
+    "brief": "Some policies cover eligible pre-hospitalisation expenses when they are related to a covered hospitalisation and submitted within the policy's stated window. Keep the doctor's referral, test reports and bills, and check the wording rather than assuming every earlier expense qualifies. Angle: paperwork can connect the test to the treatment."
+  },
+  {
+    "id": "health-post-hospitalisation-bills",
+    "category": "health",
+    "topic": "Discharged from hospital? Your follow-up bills may still matter",
+    "brief": "Some policies cover eligible post-hospitalisation expenses related to a covered admission for a defined period. Keep prescriptions, follow-up reports and receipts, and check the policy's time window and submission requirements. Angle: the claim paperwork may continue after the patient gets home."
+  },
+  {
+    "id": "health-daycare-vs-opd",
+    "category": "health",
+    "topic": "Day-care treatment and OPD are different policy questions",
+    "brief": "A listed day-care procedure can be covered without an overnight stay, while routine outpatient visits are a separate benefit and may not be covered. Definitions and procedure lists vary by plan. Angle: check the policy's day-care list and OPD section instead of judging by how long you stayed."
+  },
+  {
+    "id": "health-icu-charges-limit",
+    "category": "health",
+    "topic": "Checked your room limit? Ask how the policy treats ICU charges too",
+    "brief": "Room and ICU charges can have different terms, limits or eligibility rules depending on the policy. Check the schedule and wording for both before comparing plans. Angle: do not assume that understanding the general room limit answers every question about an ICU stay."
+  },
+  {
+    "id": "health-organ-donor-expenses",
+    "category": "health",
+    "topic": "Planning a transplant? Check the policy's donor-expense clause",
+    "brief": "A recipient's policy may cover eligible medical expenses for an organ donor subject to its terms, limits and conditions; it does not necessarily cover every donor-related cost. Check the wording and ask the insurer before planned treatment. Angle: confirm the scope before relying on a broad promise of transplant cover."
+  },
+  {
+    "id": "health-home-nursing-cover",
+    "category": "health",
+    "topic": "Home nursing after discharge is not automatically domiciliary cover",
+    "brief": "Domiciliary hospitalisation and nursing or attendant care at home can be treated differently by policies. Check whether post-discharge nursing is included, what conditions apply and whether a limit is stated. Angle: ask about the exact care needed, not just whether the plan mentions treatment at home."
+  },
+  {
+    "id": "health-remaining-cover-after-claim",
+    "category": "health",
+    "topic": "After one big claim, check how much cover is left for the year",
+    "brief": "A paid claim can reduce the available base sum insured. A restoration benefit may refill it, but its trigger and permitted use vary by plan. Check the current balance and restoration terms before assuming the original amount is still available. Angle: one claim can change the cover left for the rest of the family."
+  },
+  {
+    "id": "health-renewal-grace-period",
+    "category": "health",
+    "topic": "Missed the renewal date? Verify your policy status before assuming you are covered",
+    "brief": "Grace-period rules and their effect on continuity or benefits depend on applicable regulations and policy terms. Contact the insurer promptly, confirm the policy status and payment instructions, and do not assume a missed due date gives uninterrupted cover. Angle: verify first; do not rely on guesswork during a gap."
+  },
+  {
+    "id": "term-multiple-cover-disclosure",
+    "category": "term",
+    "topic": "Applying for a second term plan? Declare your existing life cover",
+    "brief": "An insurer may ask about existing life insurance when assessing a new application. Answer the proposal form accurately and provide the details requested. Angle: another policy is not a reason to leave information out; complete disclosure helps the insurer assess the application."
+  },
+  {
+    "id": "term-proposal-form-review",
+    "category": "term",
+    "topic": "Before signing a term proposal, read the health answers line by line",
+    "brief": "The proposal form records information the insurer uses to assess risk, including health history and habits. Review every answer, correct anything inaccurate and keep a copy of the submitted form. Angle: do not let an agent's shorthand become your official answer."
+  },
+  {
+    "id": "term-minor-nominee-appointee",
+    "category": "term",
+    "topic": "Naming a minor as nominee? Check the appointee details too",
+    "brief": "If a minor is nominated, an appointee may be designated to receive the policy proceeds on the minor's behalf, subject to applicable rules and the insurer's process. Check the nomination form and keep details current. Angle: naming the child is only one part of planning."
+  },
+  {
+    "id": "term-terminal-illness-definition",
+    "category": "term",
+    "topic": "Terminal illness benefit: check the policy definition, not just the label",
+    "brief": "A terminal illness benefit, where offered, depends on the policy's definition, evidence requirements and exclusions. It is not automatically the same as critical illness cover. Angle: compare the triggering condition in the wording rather than relying on a benefit name."
+  },
+  {
+    "id": "term-paid-loan-cover-review",
+    "category": "term",
+    "topic": "Paid off your home loan? Recheck your term cover before changing it",
+    "brief": "Clearing a loan reduces one liability, but dependants, income needs and other obligations may still matter. Review the full family picture before changing or ending a term policy. Angle: a debt ending is a useful review point, not an automatic instruction to cancel cover."
+  },
+  {
+    "id": "travel-visa-refused-cancellation",
+    "category": "travel",
+    "topic": "Visa refused? Check whether your trip-cancellation cover includes that reason",
+    "brief": "Trip-cancellation policies cover listed reasons and may treat visa refusal differently from other cancellations. Read the covered-reasons list, exclusions and claim evidence requirements before relying on a payout. Angle: the reason for cancelling matters as much as the fact that the trip did not happen."
+  },
+  {
+    "id": "travel-cruise-medical-evacuation",
+    "category": "travel",
+    "topic": "Cruise holiday booked? Check medical and evacuation limits before sailing",
+    "brief": "Cruise itineraries can involve medical care away from ordinary hospital networks and may require evacuation. Check whether the policy covers the itinerary, emergency medical costs and evacuation, and note the relevant limits and exclusions. Angle: verify the exact trip type rather than assuming ordinary travel cover fits."
+  },
+  {
+    "id": "travel-rental-car-damage",
+    "category": "travel",
+    "topic": "Renting a car abroad? Do not assume travel cover pays for car damage",
+    "brief": "Travel policies may exclude or limit rental-vehicle damage, and a card or rental-company waiver may have separate conditions. Read each document and confirm who covers damage, excess and liability before driving. Angle: personal travel medical cover and rental-car protection are different questions."
+  },
+  {
+    "id": "travel-domestic-policy-scope",
+    "category": "travel",
+    "topic": "Domestic getaway planned? Check where your travel policy actually applies",
+    "brief": "Travel policies differ in geographic scope, trip requirements and eligible benefits; some are designed for international travel. Check whether the specific domestic journey and travellers meet the policy conditions. Angle: do not assume a policy bought for one kind of trip covers every journey."
+  },
+  {
+    "id": "travel-infant-age-eligibility",
+    "category": "travel",
+    "topic": "Taking a baby abroad? Check the policy's age and traveller eligibility rules",
+    "brief": "Minimum age, traveller eligibility and benefit terms can vary by travel policy. Check that every family member is named or otherwise included, and confirm any age-related conditions before departure. Angle: verify the youngest traveller is covered instead of assuming family cover is automatic."
+  },
+  {
+    "id": "claims-discharge-summary-check",
+    "category": "claims",
+    "topic": "Before leaving hospital, check the names, dates and diagnosis on the discharge summary",
+    "brief": "The discharge summary is an important record of the admission and treatment. Check that identifying details and dates are accurate, and ask the hospital to correct an error through its proper process. Angle: resolve a paperwork mismatch while the care team is still easy to reach."
+  },
+  {
+    "id": "claims-hospital-itemised-bill",
+    "category": "claims",
+    "topic": "Ask for an itemised hospital bill before filing reimbursement",
+    "brief": "An itemised bill helps you understand the charges and match them with receipts, prescriptions and the discharge summary. Keep the documents the insurer requests and retain copies of what you submit. Angle: a clear bill is easier to review than a single unexplained total."
+  },
+  {
+    "id": "claims-name-mismatch-correction",
+    "category": "claims",
+    "topic": "Name mismatch on a claim document? Ask the issuer for a corrected copy",
+    "brief": "Differences between the policy, hospital records and bills can trigger questions during claim processing. Ask the hospital or document issuer to correct genuine errors and keep the updated copy; do not alter official documents yourself. Angle: fix the source record rather than hoping the mismatch goes unnoticed."
+  },
+  {
+    "id": "claims-query-specific-response",
+    "category": "claims",
+    "topic": "Got a claim query? Reply to the exact question and keep proof",
+    "brief": "Read the insurer's request carefully, answer each point with the relevant document and submit it through the stated channel. Keep a copy and proof of submission with the claim reference. Angle: a direct, documented reply is more useful than sending an unlabelled bundle of papers."
+  },
+  {
+    "id": "claims-rejection-clause-review",
+    "category": "claims",
+    "topic": "Claim rejected? Look for the reason and policy clause cited",
+    "brief": "Read the written decision and identify the reason and policy wording it relies on. If the explanation is unclear, ask the insurer for clarification and follow its grievance process. Angle: understand the stated basis before deciding what to challenge."
+  },
+  {
+    "id": "claims-emergency-notification",
+    "category": "claims",
+    "topic": "Emergency admission? Notify the insurer as soon as it is practical",
+    "brief": "Policies can specify how and when to notify the insurer or TPA after an emergency admission. Focus on care first, then follow the policy's notification process as soon as practical and keep a record of the contact. Angle: know the process before an emergency, without delaying treatment."
+  },
+  {
+    "id": "money-emergency-fund-vs-insurance",
+    "category": "money",
+    "topic": "Emergency savings and insurance do different jobs",
+    "brief": "Savings provide money you can access for a range of needs; insurance transfers specified risks under a contract. Neither automatically replaces the other. Angle: keep the distinction simple: know what you can self-fund and what risks your policy is meant to cover."
+  },
+  {
+    "id": "money-before-cancelling-policy",
+    "category": "money",
+    "topic": "About to cancel a policy to save money? Check the cover you would lose",
+    "brief": "Ending a policy can remove cover and may affect waiting-period continuity or future eligibility, depending on the policy and circumstances. Before cancelling, ask the insurer about available options and compare the consequences. Angle: make the decision with the coverage gap in view, not only the next premium."
+  },
+  {
+    "id": "money-family-policy-inventory",
+    "category": "money",
+    "topic": "Could your family find every policy and renewal date?",
+    "brief": "Keep a secure household inventory of insurer names, policy numbers, insured members, renewal dates and claim contacts. Make sure a trusted family member knows how to access it without sharing passwords insecurely. Angle: a simple record can make renewals and emergencies easier to manage."
+  },
+  {
+    "id": "money-premium-payment-backup",
+    "category": "money",
+    "topic": "If your income pauses, know which insurance premiums are due next",
+    "brief": "A job change or income interruption can make renewal dates easy to miss. List upcoming premiums, confirm the payment options with each insurer and contact them before a due date if you need help. Angle: a short cash-flow check can prevent an avoidable policy lapse."
+  },
+  {
+    "id": "myth-sum-insured-guarantees-full-bill",
+    "category": "myth",
+    "topic": "Myth: your sum insured guarantees every hospital bill is paid",
+    "brief": "The sum insured is not a promise to pay every charge. Eligible expenses remain subject to policy terms, limits, exclusions, waiting periods and cost-sharing clauses. Angle: bust the assumption without dismissing the value of cover; read what the policy actually pays for."
+  },
+  {
+    "id": "myth-same-sum-same-cover",
+    "category": "myth",
+    "topic": "Myth: two policies with the same sum insured offer the same protection",
+    "brief": "Policies with the same headline sum insured can differ in room eligibility, co-pay, sub-limits, exclusions, network and benefit definitions. Angle: compare the conditions that determine how cover works, not only the largest number on the brochure."
   }
 ]
